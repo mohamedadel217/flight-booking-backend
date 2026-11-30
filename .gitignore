@@ -1,0 +1,24 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.DS_Store
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.log
+
+# Additional IDE metadata and local credentials
+.vscode/
+*.ipr
+*.iws
+application-local.yaml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
